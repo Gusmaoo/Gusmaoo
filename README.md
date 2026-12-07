@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Arhtur Gusmão Maciel, tenho 18 anos e sou natural de Pernambuco. Concluí o ensino médio no IFPE, com o curso técnico em Desenvolvimento de Sistemas. Atualmente, estou cursando Ciência da Computação na Cesar School. Programo desde os meus 14 anos e ja fiz projetos no Hackaton, sou também atleta de triatletismo e faço curso de japonês há 1 ano, tenho também inglês intermediário.
+Me chamo Arthur Gusmão Maciel, tenho 18 anos e sou natural de Pernambuco. Concluí o ensino médio no IFPE, com o curso técnico em Desenvolvimento de Sistemas. Atualmente, estou cursando Ciência da Computação na Cesar School. Programo desde os meus 14 anos e ja fiz projetos no Hackaton, sou também atleta de triatletismo e faço curso de japonês há 1 ano, tenho também inglês intermediário.
 
 <p align="left">
         <img 
@@ -14,7 +14,7 @@ Me chamo Arhtur Gusmão Maciel, tenho 18 anos e sou natural de Pernambuco. Concl
         <img 
             alt="Instagram account" 
             title="Conta do Instagram" 
-            src="https://custom-icon-badges.demolab.com/badge/-Discuss-plum?style=for-the-badge&logo=comment-discussion&logoColor=black0"
+            src="https://custom-icon-badges.demolab.com/badge/-Discuss-plum?style=for-the-badge&logo=comment-discussion&logoColor=black1"
         />
     </a> 
 

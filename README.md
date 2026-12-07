@@ -19,9 +19,13 @@ Estudante de **Técnico em Desenvolvimento de Sistemas** no **IFPE (Jaboatão do
 
 ## 📱 Projeto em destaque
 
-**[Portal Escolar (mobile-app-prog3)](https://github.com/Gusmaoo/mobile-app-prog3)**
-App mobile com perfis de aluno, professor e coordenação: boletim, frequência, lançamento de notas, agendamento de atendimentos e abono de faltas com envio de comprovante.
+**Portal Escolar**, em duas versões: app mobile e site. Ambas têm perfis de aluno, professor e coordenação: boletim, frequência, lançamento de notas, agendamento de atendimentos e abono de faltas com envio de comprovante.
+
+**[App mobile (mobile-app-prog3)](https://github.com/Gusmaoo/mobile-app-prog3)**
 **Stack:** React Native (Expo), Node.js (Express) e SQLite.
+
+**[Site (site-web-prog3)](https://github.com/Gusmaoo/site-web-prog3)**
+**Stack:** HTML, CSS, JavaScript, Node.js (Express) e SQLite.
 
 ## 🌎 Idiomas
 
